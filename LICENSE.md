@@ -1,4 +1,4 @@
-#  
+#  Experience survive lava for brainrots like never before with survive lava for brainrots Scripts best, the #1 Script. Includes auto-sell and no
 
 
 
